@@ -5,6 +5,19 @@
 
 *English: a setup guide for using two Blender MCP servers together, with links to skills and a small Windows fix. The servers and skills are third-party projects and are not included.*
 
+## Установка через агента
+
+Вставьте в Claude Code или Codex:
+
+```text
+Скачай https://github.com/moonfriendlvsu/blender-mcp-setup и установи по README.
+Коннекторы blender-rs и официальный blender_mcp, а также навыки возьми со страниц авторов по ссылкам из README. Патч применяй, только если проходит git apply --check.
+Подключи только для папки, где я работаю с этой программой: спроси, какая. Ничего существующего не затирай, перед правкой настроек сделай копию.
+В конце проверь, что коннектор отвечает, и напиши, что мне нужно сделать руками.
+```
+
+Поставить сразу все коннекторы (SketchUp, AutoCAD, 3ds Max, Blender, Revit): [INSTALL_ALL.md](https://github.com/moonfriendlvsu/sketchup-mcp/blob/main/INSTALL_ALL.md).
+
 ## Что поставить
 
 | Что | Откуда | Лицензия |
