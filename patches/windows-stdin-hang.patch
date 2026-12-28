@@ -1,0 +1,13 @@
+diff --git a/mcp/blmcp/tools_helpers/blender_cli.py b/mcp/blmcp/tools_helpers/blender_cli.py
+index 66a4535..f89487a 100644
+--- a/mcp/blmcp/tools_helpers/blender_cli.py
++++ b/mcp/blmcp/tools_helpers/blender_cli.py
+@@ -68,6 +68,8 @@ def run_blender_cli(
+     try:
+         proc = subprocess.run(
+             [blender, "--background", blend_file, "--python-expr", wrapper],
++            # Local patch: on Windows, inheriting the MCP stdio pipe (busy with a pending read) hangs CreateProcess.
++            stdin=subprocess.DEVNULL,
+             capture_output=True,
+             text=True,
+             timeout=timeout,

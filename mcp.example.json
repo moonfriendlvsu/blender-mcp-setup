@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "blender-rs": {
+      "command": "C:/path/to/rust-blender-mcp.exe",
+      "args": [],
+      "env": {
+        "BLENDER_PATH": "C:/path/to/blender.exe"
+      }
+    },
+    "blender": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "C:/path/to/blender_mcp/mcp",
+        "blender-mcp"
+      ],
+      "env": {
+        "BLENDER_PATH": "C:/path/to/blender.exe"
+      }
+    }
+  }
+}
